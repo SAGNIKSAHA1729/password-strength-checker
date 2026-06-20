@@ -542,7 +542,6 @@ export default function App() {
 
                 </div>
               </div>
-        </div>
       </main>
 
       {/* Solid human bottom privacy note decoration */}
